@@ -1,5 +1,5 @@
 <h1>Odugi Wiki</h1>
 
 <ul>
-   <li><a href="https://github.com/ODUGI/Odugi/wiki/1주차-목표">1주차 목표</li> 
+   <li><a href="https://github.com/ODUGI/Odugi-Main-Project/wiki/1주차-목표">1주차 목표</li> 
 <ul>
