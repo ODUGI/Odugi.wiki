@@ -42,11 +42,11 @@
 
 
 # 허다은 🐰
+- [X] 채팅 괄호 문제 해결
 - [ ] Storybook을 활용하여 디자인 시스템 구축하기 공부하기 ([url](https://velog.io/@velopert/create-your-own-design-system-with-storybook))
 - 최적화
    - [ ] Optimistic Updates 이슈 해결하기
    - [ ] memo, useCallback, useMemo 사용
-- [ ] atom을 Storybook으로 정리하기 (Addon 활용)
 - [ ] access token, refresh token 구현하기
 - [ ] 새용자 새로 입장 후, 채팅 입력 시 프로필 사진/이름/날짜 안뜨는 에러 해결하기
 - [ ] 친구 요청 보내기 인풋에서 '~에게 성공적으로 친구 요청을 보냈어요.'에 메일 뜨도록 작성하기
