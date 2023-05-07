@@ -32,6 +32,17 @@
 
 # 허다은 🐰
 - [ ] Storybook을 활용하여 디자인 시스템 구축하기 공부하기 ([url](https://velog.io/@velopert/create-your-own-design-system-with-storybook))
-- [ ] Optimistic Updates 이슈 해결하기
+- 최적화
+   - [ ] Optimistic Updates 이슈 해결하기
+   - [ ] memo, useCallback, useMemo 사용
 - [ ] atom을 Storybook으로 정리하기 (Addon 활용)
-
+- [ ] access token, refresh token 구현하기
+- [ ] 새용자 새로 입장 후, 채팅 입력 시 프로필 사진/이름/날짜 안뜨는 에러 해결하기
+- [ ] 친구 요청 보내기 인풋에서 '~에게 성공적으로 친구 요청을 보냈어요.'에 메일 뜨도록 작성하기
+- [ ] 첫 번째 채팅 내용 줄 너비 조절하기
+- [ ] 커뮤니티 생성 시 에러 발생
+- [ ] 메시지 보내기 인풋에서 상단바에 뜨는 텍스트 + '에 메시지 보내기'
+- [ ] 카테고리 이름, 상단바 카테고리 이름, 채팅에 ~보내기 이름 모두 통일
+- [ ] Tab2Header에 커뮤니티 이름 반영 (드롭다운 부분)
+- [ ] z-index 정리하기
+- [ ] 웰컴 메시지 구현
