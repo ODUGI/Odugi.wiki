@@ -1,5 +1,6 @@
 `2023/05/07 ~ 2023/05/28`
 <br><br>
+참고 링크: https://jacky0831.notion.site/5-5992cac2fc9742f480652db574e40d30
 
 
 <br><br>
